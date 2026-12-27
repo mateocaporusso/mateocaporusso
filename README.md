@@ -1,118 +1,87 @@
+
 <div align="center">
-
-<br>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=900&color=10B981&center=true&vCenter=true&width=650&lines=DATA+%7C+ANALYSIS+%7C+INSIGHTS;SQL+%7C+DATABASES+%7C+BUSINESS+INTELLIGENCE;DATA+%7C+INSIGHTS+%7C+DECISIONS" alt="Data Analytics"/>
-
-<br><br>
 
 # Mateo Caporusso
 
-### `Data Analytics`
+**Aspiring Data Engineer**
 
-**Transformo datos en información clara para apoyar mejores decisiones de negocio.**
+Python · SQL · Pandas · PostgreSQL · Databricks
 
-<br>
-
-<img src="https://img.shields.io/badge/DATA-ANALYTICS-0EA5E9?style=for-the-badge&logo=googleanalytics&logoColor=white"/>
-<img src="https://img.shields.io/badge/BUSINESS-INTELLIGENCE-10B981?style=for-the-badge&logo=powerbi&logoColor=white"/>
-
-<br><br>
+[GitHub](https://github.com/mateocaporusso)
 
 </div>
 
-<div align="center">
+---
 
-<img src="https://raw.githubusercontent.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/main/assets/data.gif" width="380">
+## About me
 
-</div>
+Actualmente me estoy formando en **Ingeniería de Datos**, con el objetivo de desarrollarme profesionalmente como Data Engineer.
 
-<br>
+Mi formación en análisis de datos me permitió construir una base en SQL, bases de datos y procesamiento de información. Actualmente estoy profundizando en la construcción de pipelines, procesos ETL y soluciones para integrar, transformar y organizar datos.
 
-Soy **Mateo**, estudiante de **Tecnicatura en Gestión y Análisis de Datos en Organizaciones en la UBA**.
+Trabajo principalmente con **Python, Pandas, SQL y PostgreSQL**, mientras incorporo nuevas herramientas y tecnologías mediante proyectos prácticos.
 
-Me interesa transformar datos en información clara, organizada y accionable. Trabajo con datos para encontrar patrones, responder preguntas reales y convertir información compleja en insights que ayuden a comprender mejor un negocio.
+Me interesa aprender haciendo, comprender cómo funcionan los procesos de datos de principio a fin y desarrollar soluciones simples, eficientes y confiables.
 
-Mi enfoque combina **análisis, bases de datos, visualización y Business Intelligence**, utilizando herramientas como **SQL, PostgreSQL, Excel, Google Sheets y Power BI**.
+## Tech stack
 
-También utilizo herramientas de **Inteligencia Artificial**, como **ChatGPT y Claude**, aplicadas al aprendizaje, investigación, análisis y productividad.
+| Área | Tecnologías |
+|---|---|
+| Lenguajes | Python, SQL |
+| Procesamiento | Pandas, PyArrow |
+| Bases de datos | PostgreSQL |
+| Plataformas | Databricks |
+| Integración | REST APIs, JSON, Parquet |
+| Herramientas | Git, GitHub |
 
-<br>
+## Projects
 
-<div align="center">
+### 01. AI Adoption Radar
 
-### `DATOS` → `ANÁLISIS` → `VISUALIZACIÓN` → `INSIGHTS`
+[Repository](https://github.com/mateocaporusso/ai-adoption-radar)
 
-</div>
+Pipeline de datos end-to-end que recopila y procesa información pública de Hugging Face, GitHub y PyPI para analizar señales de adopción de tecnologías de inteligencia artificial.
 
-<br>
+**Architecture:** Medallion (Bronze → Silver → Gold)
 
-<div align="center">
+- **Bronze:** extracción y almacenamiento de datos originales en JSON.
+- **Silver:** limpieza, transformación y validación con Python y Pandas.
+- **Gold:** generación de datasets agregados para consultas analíticas.
+- **Data Quality:** 45 controles de validación aprobados.
 
-<img src="https://img.shields.io/badge/SQL-0EA5E9?style=flat-square&logo=databricks&logoColor=white"/>
-<img src="https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
-<img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white"/>
-<img src="https://img.shields.io/badge/Google%20Sheets-34A853?style=flat-square&logo=googlesheets&logoColor=white"/>
-<img src="https://img.shields.io/badge/ChatGPT-10A37F?style=flat-square&logo=openai&logoColor=white"/>
-<img src="https://img.shields.io/badge/Claude-6B8E7D?style=flat-square&logo=claude&logoColor=white"/>
+**Technologies:** Python · Pandas · Requests · PyArrow · SQL · PostgreSQL · Parquet
 
-</div>
+*Estado:* pipeline de procesamiento implementado. La integración con una base PostgreSQL real y la orquestación programada están pendientes.
 
-<br><br>
+### 02. Hydrology Data Engineering Pipeline
 
-<div align="center">
+*En desarrollo*
 
-### Actualmente
+Proyecto de Ingeniería de Datos basado en información pública del **USGS (United States Geological Survey)**.
 
-</div>
+El objetivo es integrar series hidrológicas históricas y recientes mediante su API, organizando los datos en una arquitectura Medallion dentro de Databricks.
 
-<br>
+Actualmente estoy trabajando en la ingesta, el procesamiento y la persistencia de los datos.
 
-Estoy desarrollando mi formación en **Data Analytics**, profundizando especialmente en **SQL, PostgreSQL, Power BI, Excel y Google Sheets**.
+**Technologies:** Python · Pandas · REST API · Databricks · SQL
 
-Mi objetivo es seguir fortaleciendo la capacidad de pasar de una pregunta de negocio a un análisis claro, una visualización útil y una conclusión basada en datos.
+*Estado:* desarrollo y validación del proceso de ingesta.
 
-<br>
+## Education
 
-<div align="center">
+**Tecnicatura en Gestión y Análisis de Datos en Organizaciones**  
+Universidad de Buenos Aires (UBA)
 
-`SQL`　`DATABASES`　`BUSINESS INTELLIGENCE`　`DATA VISUALIZATION`
+Formación complementaria mediante proyectos prácticos y aprendizaje continuo en Ingeniería de Datos.
 
-</div>
+## Career objective
 
-<br><br>
+Busco mi primera oportunidad como **Data Engineer Trainee / Junior**, donde pueda aplicar mis conocimientos, colaborar con otros profesionales y continuar desarrollándome en la construcción y mantenimiento de soluciones de datos.
 
-<div align="center">
-
-## `Conectemos`
-
-<br>
-
-<a href="TU_LINKEDIN">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:TU_EMAIL">
-<img src="https://img.shields.io/badge/Gmail-10B981?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://github.com/mateocaporusso">
-<img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<br><br>
-
-**Mateo Caporusso**
-
-`Data Analytics · Buenos Aires, Argentina`
-
-</div>
-
-<br>
+---
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0EA5E9&height=100&section=footer"/>
+*Building, learning and growing in Data Engineering.*
 
 </div>
